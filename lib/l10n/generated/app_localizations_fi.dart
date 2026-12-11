@@ -99,7 +99,14 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Mitään tietoja ei koskaan lähde puhelimestasi. Běhánekissa ei ole tiliä, palvelinta, analytiikkaa eikä mainoksia.';
+      'Juoksusi, reittisi ja sijaintisi pysyvät puhelimessasi. Běhánekissa ei ole tiliä eikä mainoksia, eikä se käytä kolmansien osapuolten analytiikkaa.';
+
+  @override
+  String get settings_stats => 'Nimettömät käyttötilastot';
+
+  @override
+  String get settings_statsHelp =>
+      'Mitä näkymiä ja toimintoja käytetään, ei koskaan sijaintiasi tai reittejäsi. Auttaa parantamaan Běhánekia.';
 
   @override
   String get map_satellite => 'Satelliitti';

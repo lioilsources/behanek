@@ -99,7 +99,14 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'କୌଣସି ଡାଟା କେବେ ଆପଣଙ୍କ ଫୋନ ଛାଡ଼େ ନାହିଁ। Běhánek ରେ ଆକାଉଣ୍ଟ, ସର୍ଭର, ଆନାଲିଟିକ୍ସ କିମ୍ବା ବିଜ୍ଞାପନ ନାହିଁ।';
+      'ଆପଣଙ୍କ ଦୌଡ଼, ରୁଟ ଓ ଅବସ୍ଥାନ ଆପଣଙ୍କ ଫୋନରେ ହିଁ ରହେ। Běhánek ରେ ଆକାଉଣ୍ଟ କିମ୍ବା ବିଜ୍ଞାପନ ନାହିଁ, ଆଉ ଏହା ତୃତୀୟ ପକ୍ଷର ଆନାଲିଟିକ୍ସ ବ୍ୟବହାର କରେ ନାହିଁ।';
+
+  @override
+  String get settings_stats => 'ଅଜ୍ଞାତ ବ୍ୟବହାର ପରିସଂଖ୍ୟାନ';
+
+  @override
+  String get settings_statsHelp =>
+      'କେଉଁ ସ୍କ୍ରିନ ଓ ସୁବିଧା ବ୍ୟବହାର ହୁଏ, କେବେ ବି ଆପଣଙ୍କ ଅବସ୍ଥାନ କିମ୍ବା ରୁଟ ନୁହେଁ। Běhánek କୁ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ।';
 
   @override
   String get map_satellite => 'ଉପଗ୍ରହ';

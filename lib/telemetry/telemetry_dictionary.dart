@@ -4,7 +4,7 @@ import '../l10n/l10n.dart';
 
 /// Verze appky, kterou build hlásí; `test/telemetry_test.dart` ji drží shodnou
 /// s `version:` v `pubspec.yaml`. Release workflow navíc hlídá shodu s tagem.
-const kAppVersion = '1.0.0';
+const kAppVersion = '1.1.0';
 
 /// Id appky ve StoreMetrics (`apps.yaml`).
 const kTelemetryApp = 'behanek';

@@ -99,7 +99,14 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Nikakvi podaci nikad ne napuštaju tvoj telefon. Běhánek nema račun, poslužitelj, analitiku ni oglase.';
+      'Tvoja trčanja, rute i lokacija ostaju na tvom telefonu. Běhánek nema račun ni oglase i ne koristi analitiku trećih strana.';
+
+  @override
+  String get settings_stats => 'Anonimna statistika korištenja';
+
+  @override
+  String get settings_statsHelp =>
+      'Koji se zasloni i funkcije koriste, nikad tvoja lokacija ni rute. Pomaže poboljšati Běhánek.';
 
   @override
   String get map_satellite => 'Satelit';

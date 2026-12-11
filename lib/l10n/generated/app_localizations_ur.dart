@@ -99,7 +99,14 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'کوئی ڈیٹا کبھی آپ کے فون سے باہر نہیں جاتا۔ Běhánek میں نہ اکاؤنٹ ہے، نہ سرور، نہ اینالیٹکس اور نہ اشتہارات۔';
+      'آپ کی دوڑیں، روٹس اور مقام آپ کے فون ہی میں رہتے ہیں۔ Běhánek میں نہ اکاؤنٹ ہے نہ اشتہارات، اور یہ کسی تیسرے فریق کا اینالیٹکس استعمال نہیں کرتا۔';
+
+  @override
+  String get settings_stats => 'گمنام استعمال کے اعداد و شمار';
+
+  @override
+  String get settings_statsHelp =>
+      'کون سی اسکرینز اور فیچرز استعمال ہوتے ہیں، کبھی آپ کا مقام یا روٹس نہیں۔ اس سے Běhánek کو بہتر بنانے میں مدد ملتی ہے۔';
 
   @override
   String get map_satellite => 'سیٹلائٹ';

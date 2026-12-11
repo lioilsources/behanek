@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} koraka/min",
   "settings_mapLayer": "Karta",
   "settings_backup": "Sigurnosna kopija svih trčanja (ZIP s GPX-om)",
-  "settings_privacy": "Nikakvi podaci nikad ne napuštaju tvoj telefon. Běhánek nema račun, poslužitelj, analitiku ni oglase.",
+  "settings_privacy": "Tvoja trčanja, rute i lokacija ostaju na tvom telefonu. Běhánek nema račun ni oglase i ne koristi analitiku trećih strana.",
+  "settings_stats": "Anonimna statistika korištenja",
+  "settings_statsHelp": "Koji se zasloni i funkcije koriste, nikad tvoja lokacija ni rute. Pomaže poboljšati Běhánek.",
 
   "map_satellite": "Satelit",
   "map_topo": "Planinarska",

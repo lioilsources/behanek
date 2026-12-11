@@ -616,7 +616,14 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get settings_privacy =>
-      'Nenhum dado sai alguma vez do teu telemóvel. O Běhánek não tem conta, servidor, análises nem anúncios.';
+      'As tuas corridas, percursos e localização ficam no teu telemóvel. O Běhánek não tem conta nem anúncios, e não usa análises de terceiros.';
+
+  @override
+  String get settings_stats => 'Estatísticas de utilização anónimas';
+
+  @override
+  String get settings_statsHelp =>
+      'Que ecrãs e funcionalidades são usados, nunca a tua localização nem os teus percursos. Ajuda a melhorar o Běhánek.';
 
   @override
   String get map_satellite => 'Satélite';

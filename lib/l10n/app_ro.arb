@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} pași/min",
   "settings_mapLayer": "Hartă",
   "settings_backup": "Copie de rezervă a tuturor alergărilor (ZIP cu GPX)",
-  "settings_privacy": "Nicio dată nu părăsește vreodată telefonul. Běhánek nu are cont, server, analiză sau reclame.",
+  "settings_privacy": "Alergările, traseele și locația ta rămân în telefon. Běhánek nu are cont și nici reclame și nu folosește analiză de la terți.",
+  "settings_stats": "Statistici de utilizare anonime",
+  "settings_statsHelp": "Ce ecrane și funcții se folosesc, niciodată locația sau traseele tale. Ajută la îmbunătățirea Běhánek.",
 
   "map_satellite": "Satelit",
   "map_topo": "Turistică",

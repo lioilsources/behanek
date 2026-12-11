@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} krokov/min",
   "settings_mapLayer": "Mapa",
   "settings_backup": "Zálohovať všetky behy (ZIP s GPX)",
-  "settings_privacy": "Žiadne dáta nikdy neopustia tvoj telefón. Běhánek nemá účet, server, analytiku ani reklamy.",
+  "settings_privacy": "Tvoje behy, trasy a poloha zostávajú v telefóne. Běhánek nemá účet ani reklamy a nepoužíva analytiku tretích strán.",
+  "settings_stats": "Anonymné štatistiky používania",
+  "settings_statsHelp": "Ktoré obrazovky a funkcie sa používajú, nikdy tvoja poloha ani trasy. Pomáha zlepšovať Běhánek.",
 
   "map_satellite": "Satelit",
   "map_topo": "Turistická",

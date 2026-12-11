@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} passos/min",
   "settings_mapLayer": "Mapa",
   "settings_backup": "Cópia de segurança de todas as corridas (ZIP de GPX)",
-  "settings_privacy": "Nenhum dado sai alguma vez do teu telemóvel. O Běhánek não tem conta, servidor, análises nem anúncios.",
+  "settings_privacy": "As tuas corridas, percursos e localização ficam no teu telemóvel. O Běhánek não tem conta nem anúncios, e não usa análises de terceiros.",
+  "settings_stats": "Estatísticas de utilização anónimas",
+  "settings_statsHelp": "Que ecrãs e funcionalidades são usados, nunca a tua localização nem os teus percursos. Ajuda a melhorar o Běhánek.",
 
   "map_satellite": "Satélite",
   "map_topo": "Trilhos",

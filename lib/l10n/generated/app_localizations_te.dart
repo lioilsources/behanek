@@ -99,7 +99,14 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'ఏ డేటా కూడా మీ ఫోన్ దాటి వెళ్లదు. Běhánek‌లో ఖాతా, సర్వర్, అనలిటిక్స్, ప్రకటనలు ఏవీ లేవు.';
+      'మీ పరుగులు, మార్గాలు, లొకేషన్ మీ ఫోన్‌లోనే ఉంటాయి. Běhánek‌లో ఖాతా లేదా ప్రకటనలు లేవు, ఇది మూడవ పక్ష అనలిటిక్స్‌ను వాడదు.';
+
+  @override
+  String get settings_stats => 'అనామక వినియోగ గణాంకాలు';
+
+  @override
+  String get settings_statsHelp =>
+      'ఏ స్క్రీన్‌లు, ఫీచర్లు వాడుతున్నారో మాత్రమే, మీ లొకేషన్ లేదా మార్గాలు ఎప్పుడూ కాదు. Běhánek‌ను మెరుగుపరచడానికి సహాయపడుతుంది.';
 
   @override
   String get map_satellite => 'ఉపగ్రహం';

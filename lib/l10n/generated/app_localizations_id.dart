@@ -98,7 +98,14 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Tidak ada data yang pernah keluar dari ponselmu. Běhánek tidak punya akun, server, analitik, maupun iklan.';
+      'Lari, rute, dan lokasimu tetap ada di ponselmu. Běhánek tidak punya akun maupun iklan, dan tidak memakai analitik pihak ketiga.';
+
+  @override
+  String get settings_stats => 'Statistik penggunaan anonim';
+
+  @override
+  String get settings_statsHelp =>
+      'Layar dan fitur mana yang dipakai, tidak pernah lokasi atau rutemu. Membantu membuat Běhánek lebih baik.';
 
   @override
   String get map_satellite => 'Satelit';

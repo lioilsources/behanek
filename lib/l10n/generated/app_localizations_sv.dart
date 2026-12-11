@@ -99,7 +99,14 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Ingen data lämnar någonsin din telefon. Běhánek har inget konto, ingen server, ingen analys och ingen reklam.';
+      'Dina löprundor, rutter och din position stannar i telefonen. Běhánek har inget konto och ingen reklam och använder ingen analys från tredje part.';
+
+  @override
+  String get settings_stats => 'Anonym användningsstatistik';
+
+  @override
+  String get settings_statsHelp =>
+      'Vilka skärmar och funktioner som används, aldrig din position eller dina rutter. Hjälper till att göra Běhánek bättre.';
 
   @override
   String get map_satellite => 'Satellit';

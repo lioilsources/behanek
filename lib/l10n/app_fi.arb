@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} askelta/min",
   "settings_mapLayer": "Kartta",
   "settings_backup": "Varmuuskopioi kaikki juoksut (GPX-ZIP)",
-  "settings_privacy": "Mitään tietoja ei koskaan lähde puhelimestasi. Běhánekissa ei ole tiliä, palvelinta, analytiikkaa eikä mainoksia.",
+  "settings_privacy": "Juoksusi, reittisi ja sijaintisi pysyvät puhelimessasi. Běhánekissa ei ole tiliä eikä mainoksia, eikä se käytä kolmansien osapuolten analytiikkaa.",
+  "settings_stats": "Nimettömät käyttötilastot",
+  "settings_statsHelp": "Mitä näkymiä ja toimintoja käytetään, ei koskaan sijaintiasi tai reittejäsi. Auttaa parantamaan Běhánekia.",
 
   "map_satellite": "Satelliitti",
   "map_topo": "Maasto",

@@ -99,7 +99,14 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'ಯಾವ ಡೇಟಾವೂ ನಿಮ್ಮ ಫೋನ್ ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ. Běhánek‌ನಲ್ಲಿ ಖಾತೆ, ಸರ್ವರ್, ಅನಾಲಿಟಿಕ್ಸ್, ಜಾಹೀರಾತು ಯಾವುದೂ ಇಲ್ಲ.';
+      'ನಿಮ್ಮ ಓಟಗಳು, ಮಾರ್ಗಗಳು ಮತ್ತು ಸ್ಥಳ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. Běhánek‌ನಲ್ಲಿ ಖಾತೆ ಅಥವಾ ಜಾಹೀರಾತು ಇಲ್ಲ, ಮತ್ತು ಅದು ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಅನಾಲಿಟಿಕ್ಸ್ ಬಳಸುವುದಿಲ್ಲ.';
+
+  @override
+  String get settings_stats => 'ಅನಾಮಧೇಯ ಬಳಕೆಯ ಅಂಕಿಅಂಶಗಳು';
+
+  @override
+  String get settings_statsHelp =>
+      'ಯಾವ ಪರದೆಗಳು ಮತ್ತು ವೈಶಿಷ್ಟ್ಯಗಳು ಬಳಕೆಯಾಗುತ್ತವೆ ಎಂಬುದು ಮಾತ್ರ, ನಿಮ್ಮ ಸ್ಥಳ ಅಥವಾ ಮಾರ್ಗಗಳು ಎಂದಿಗೂ ಅಲ್ಲ. Běhánek ಅನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.';
 
   @override
   String get map_satellite => 'ಉಪಗ್ರಹ';

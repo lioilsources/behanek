@@ -98,7 +98,14 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'ไม่มีข้อมูลใดออกจากโทรศัพท์ของคุณ Běhánek ไม่มีบัญชี ไม่มีเซิร์ฟเวอร์ ไม่มีการวิเคราะห์ และไม่มีโฆษณา';
+      'การวิ่ง เส้นทาง และตำแหน่งของคุณอยู่ในโทรศัพท์ของคุณเท่านั้น Běhánek ไม่มีบัญชีและไม่มีโฆษณา และไม่ใช้การวิเคราะห์ของบุคคลที่สาม';
+
+  @override
+  String get settings_stats => 'สถิติการใช้งานแบบไม่ระบุตัวตน';
+
+  @override
+  String get settings_statsHelp =>
+      'เฉพาะว่าหน้าจอและฟีเจอร์ใดถูกใช้ ไม่เคยรวมตำแหน่งหรือเส้นทางของคุณ ช่วยให้ Běhánek ดีขึ้น';
 
   @override
   String get map_satellite => 'ดาวเทียม';
