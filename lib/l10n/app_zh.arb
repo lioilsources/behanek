@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} 步/分钟",
   "settings_mapLayer": "地图",
   "settings_backup": "备份所有跑步（GPX 的 ZIP 包）",
-  "settings_privacy": "任何数据都不会离开你的手机。Běhánek 没有账号、没有服务器、没有分析，也没有广告。",
+  "settings_privacy": "你的跑步记录、路线和位置都只留在手机里。Běhánek 没有账号、没有广告，也不使用第三方分析。",
+  "settings_stats": "匿名使用统计",
+  "settings_statsHelp": "只记录使用了哪些页面和功能，绝不包含你的位置或路线。帮助改进 Běhánek。",
 
   "map_satellite": "卫星",
   "map_topo": "户外",
@@ -128,6 +130,7 @@
 
   "notif_recording": "正在记录你的跑步",
   "notif_channel": "跑步记录",
+  "notif_liveChannel": "跑步实时状态",
 
   "cue_km": "{count, plural, other{{count} 公里}}",
   "cue_kmDecimal": "{value} 公里",

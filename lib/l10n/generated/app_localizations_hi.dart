@@ -99,7 +99,14 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'कोई भी डेटा कभी आपके फ़ोन से बाहर नहीं जाता। Běhánek में न खाता है, न सर्वर, न एनालिटिक्स और न विज्ञापन।';
+      'आपकी दौड़, रूट और लोकेशन आपके फ़ोन में ही रहते हैं। Běhánek में न खाता है, न विज्ञापन, और यह किसी तीसरे पक्ष का एनालिटिक्स इस्तेमाल नहीं करता।';
+
+  @override
+  String get settings_stats => 'गुमनाम उपयोग आँकड़े';
+
+  @override
+  String get settings_statsHelp =>
+      'कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल होती हैं, कभी आपकी लोकेशन या रूट नहीं। इससे Běhánek को बेहतर बनाने में मदद मिलती है।';
 
   @override
   String get map_satellite => 'सैटेलाइट';
@@ -416,6 +423,9 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get notif_channel => 'दौड़ रिकॉर्डिंग';
+
+  @override
+  String get notif_liveChannel => 'दौड़ की लाइव स्थिति';
 
   @override
   String cue_km(int count) {

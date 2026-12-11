@@ -99,7 +99,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Hiçbir veri telefonundan asla çıkmaz. Běhánek\'in hesabı, sunucusu, analitiği ve reklamı yoktur.';
+      'Koşuların, rotaların ve konumun telefonunda kalır. Běhánek\'in hesabı ve reklamı yoktur, üçüncü taraf analitik de kullanmaz.';
+
+  @override
+  String get settings_stats => 'Anonim kullanım istatistikleri';
+
+  @override
+  String get settings_statsHelp =>
+      'Hangi ekranların ve özelliklerin kullanıldığı, asla konumun veya rotaların değil. Běhánek\'i geliştirmeye yardımcı olur.';
 
   @override
   String get map_satellite => 'Uydu';
@@ -416,6 +423,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get notif_channel => 'Koşu kaydı';
+
+  @override
+  String get notif_liveChannel => 'Canlı koşu durumu';
 
   @override
   String cue_km(int count) {

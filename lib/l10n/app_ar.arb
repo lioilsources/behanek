@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} خطوة/دقيقة",
   "settings_mapLayer": "الخريطة",
   "settings_backup": "نسخ احتياطي لكل الجولات (ZIP من GPX)",
-  "settings_privacy": "لا تغادر أي بيانات هاتفك أبدًا. لا يوجد في Běhánek حساب ولا خادم ولا تحليلات ولا إعلانات.",
+  "settings_privacy": "تبقى جولات الجري والمسارات وموقعك على هاتفك. لا يوجد في Běhánek حساب ولا إعلانات، ولا يستخدم تحليلات من جهات خارجية.",
+  "settings_stats": "إحصاءات استخدام مجهولة الهوية",
+  "settings_statsHelp": "أي الشاشات والميزات تُستخدم، وليس موقعك أو مساراتك أبدًا. يساعد ذلك على تحسين Běhánek.",
 
   "map_satellite": "قمر صناعي",
   "map_topo": "طبيعة",
@@ -128,6 +130,7 @@
 
   "notif_recording": "جارٍ تسجيل جولتك",
   "notif_channel": "تسجيل الجري",
+  "notif_liveChannel": "حالة الجري المباشرة",
 
   "cue_km": "{count, plural, zero{{count} كيلومتر} one{كيلومتر واحد} two{كيلومتران} few{{count} كيلومترات} many{{count} كيلومترًا} other{{count} كيلومتر}}",
   "cue_kmDecimal": "{value} كيلومتر",

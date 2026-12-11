@@ -99,7 +99,14 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Ingen data forlader nogensinde din telefon. Běhánek har ingen konto, ingen server, ingen analyse og ingen reklamer.';
+      'Dine løb, ruter og din placering bliver på din telefon. Běhánek har ingen konto og ingen reklamer og bruger ingen analyse fra tredjeparter.';
+
+  @override
+  String get settings_stats => 'Anonym brugsstatistik';
+
+  @override
+  String get settings_statsHelp =>
+      'Hvilke skærme og funktioner der bliver brugt, aldrig din placering eller dine ruter. Hjælper med at gøre Běhánek bedre.';
 
   @override
   String get map_satellite => 'Satellit';
@@ -416,6 +423,9 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get notif_channel => 'Registrering af løb';
+
+  @override
+  String get notif_liveChannel => 'Løbet live';
 
   @override
   String cue_km(int count) {

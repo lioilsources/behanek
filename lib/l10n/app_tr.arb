@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} adım/dk",
   "settings_mapLayer": "Harita",
   "settings_backup": "Tüm koşuları yedekle (GPX içeren ZIP)",
-  "settings_privacy": "Hiçbir veri telefonundan asla çıkmaz. Běhánek'in hesabı, sunucusu, analitiği ve reklamı yoktur.",
+  "settings_privacy": "Koşuların, rotaların ve konumun telefonunda kalır. Běhánek'in hesabı ve reklamı yoktur, üçüncü taraf analitik de kullanmaz.",
+  "settings_stats": "Anonim kullanım istatistikleri",
+  "settings_statsHelp": "Hangi ekranların ve özelliklerin kullanıldığı, asla konumun veya rotaların değil. Běhánek'i geliştirmeye yardımcı olur.",
 
   "map_satellite": "Uydu",
   "map_topo": "Doğa",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Koşun kaydediliyor",
   "notif_channel": "Koşu kaydı",
+  "notif_liveChannel": "Canlı koşu durumu",
 
   "cue_km": "{count, plural, one{1 kilometre} other{{count} kilometre}}",
   "cue_kmDecimal": "{value} kilometre",

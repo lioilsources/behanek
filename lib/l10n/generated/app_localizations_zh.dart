@@ -96,7 +96,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_backup => '备份所有跑步（GPX 的 ZIP 包）';
 
   @override
-  String get settings_privacy => '任何数据都不会离开你的手机。Běhánek 没有账号、没有服务器、没有分析，也没有广告。';
+  String get settings_privacy =>
+      '你的跑步记录、路线和位置都只留在手机里。Běhánek 没有账号、没有广告，也不使用第三方分析。';
+
+  @override
+  String get settings_stats => '匿名使用统计';
+
+  @override
+  String get settings_statsHelp => '只记录使用了哪些页面和功能，绝不包含你的位置或路线。帮助改进 Běhánek。';
 
   @override
   String get map_satellite => '卫星';
@@ -410,6 +417,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notif_channel => '跑步记录';
 
   @override
+  String get notif_liveChannel => '跑步实时状态';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -575,7 +585,14 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settings_backup => '備份所有跑步（GPX 的 ZIP 檔）';
 
   @override
-  String get settings_privacy => '任何資料都不會離開你的手機。Běhánek 沒有帳號、沒有伺服器、沒有分析，也沒有廣告。';
+  String get settings_privacy =>
+      '你的跑步紀錄、路線和位置都只留在手機裡。Běhánek 沒有帳號、沒有廣告，也不使用第三方分析。';
+
+  @override
+  String get settings_stats => '匿名使用統計';
+
+  @override
+  String get settings_statsHelp => '只記錄使用了哪些畫面和功能，絕不包含你的位置或路線。幫助改進 Běhánek。';
 
   @override
   String get map_satellite => '衛星';
@@ -887,6 +904,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get notif_channel => '跑步紀錄';
+
+  @override
+  String get notif_liveChannel => '跑步即時狀態';
 
   @override
   String cue_km(int count) {

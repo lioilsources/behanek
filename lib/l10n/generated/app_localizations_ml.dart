@@ -99,7 +99,14 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'ഒരു ഡാറ്റയും ഒരിക്കലും നിങ്ങളുടെ ഫോൺ വിട്ടുപോകില്ല. Běhánek-ൽ അക്കൗണ്ടോ സെർവറോ അനലിറ്റിക്സോ പരസ്യങ്ങളോ ഇല്ല.';
+      'നിങ്ങളുടെ ഓട്ടങ്ങളും റൂട്ടുകളും ലൊക്കേഷനും നിങ്ങളുടെ ഫോണിൽത്തന്നെ നിൽക്കും. Běhánek-ൽ അക്കൗണ്ടോ പരസ്യങ്ങളോ ഇല്ല, മൂന്നാം കക്ഷി അനലിറ്റിക്സും ഉപയോഗിക്കുന്നില്ല.';
+
+  @override
+  String get settings_stats => 'അജ്ഞാത ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ';
+
+  @override
+  String get settings_statsHelp =>
+      'ഏതൊക്കെ സ്ക്രീനുകളും ഫീച്ചറുകളും ഉപയോഗിക്കുന്നു എന്നത് മാത്രം, ഒരിക്കലും നിങ്ങളുടെ ലൊക്കേഷനോ റൂട്ടുകളോ അല്ല. Běhánek മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു.';
 
   @override
   String get map_satellite => 'ഉപഗ്രഹം';
@@ -416,6 +423,9 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get notif_channel => 'ഓട്ടം റെക്കോർഡിംഗ്';
+
+  @override
+  String get notif_liveChannel => 'ഓട്ടത്തിന്റെ തത്സമയ നില';
 
   @override
   String cue_km(int count) {

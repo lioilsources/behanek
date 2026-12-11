@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} कदम/मिनट",
   "settings_mapLayer": "नक्शा",
   "settings_backup": "सभी दौड़ों का बैकअप (GPX का ZIP)",
-  "settings_privacy": "कोई भी डेटा कभी आपके फ़ोन से बाहर नहीं जाता। Běhánek में न खाता है, न सर्वर, न एनालिटिक्स और न विज्ञापन।",
+  "settings_privacy": "आपकी दौड़, रूट और लोकेशन आपके फ़ोन में ही रहते हैं। Běhánek में न खाता है, न विज्ञापन, और यह किसी तीसरे पक्ष का एनालिटिक्स इस्तेमाल नहीं करता।",
+  "settings_stats": "गुमनाम उपयोग आँकड़े",
+  "settings_statsHelp": "कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल होती हैं, कभी आपकी लोकेशन या रूट नहीं। इससे Běhánek को बेहतर बनाने में मदद मिलती है।",
 
   "map_satellite": "सैटेलाइट",
   "map_topo": "आउटडोर",
@@ -128,6 +130,7 @@
 
   "notif_recording": "आपकी दौड़ रिकॉर्ड हो रही है",
   "notif_channel": "दौड़ रिकॉर्डिंग",
+  "notif_liveChannel": "दौड़ की लाइव स्थिति",
 
   "cue_km": "{count, plural, one{{count} किलोमीटर} other{{count} किलोमीटर}}",
   "cue_kmDecimal": "{value} किलोमीटर",

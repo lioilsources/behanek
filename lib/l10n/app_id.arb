@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} langkah/mnt",
   "settings_mapLayer": "Peta",
   "settings_backup": "Cadangkan semua lari (ZIP berisi GPX)",
-  "settings_privacy": "Tidak ada data yang pernah keluar dari ponselmu. Běhánek tidak punya akun, server, analitik, maupun iklan.",
+  "settings_privacy": "Lari, rute, dan lokasimu tetap ada di ponselmu. Běhánek tidak punya akun maupun iklan, dan tidak memakai analitik pihak ketiga.",
+  "settings_stats": "Statistik penggunaan anonim",
+  "settings_statsHelp": "Layar dan fitur mana yang dipakai, tidak pernah lokasi atau rutemu. Membantu membuat Běhánek lebih baik.",
 
   "map_satellite": "Satelit",
   "map_topo": "Alam",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Merekam larimu",
   "notif_channel": "Perekaman lari",
+  "notif_liveChannel": "Status lari langsung",
 
   "cue_km": "{count, plural, other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

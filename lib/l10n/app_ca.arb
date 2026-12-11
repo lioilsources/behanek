@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} passes/min",
   "settings_mapLayer": "Mapa",
   "settings_backup": "Còpia de totes les curses (ZIP de GPX)",
-  "settings_privacy": "Cap dada surt mai del teu telèfon. Běhánek no té compte, ni servidor, ni analítica, ni anuncis.",
+  "settings_privacy": "Les teves curses, rutes i ubicació es queden al teu telèfon. Běhánek no té compte ni anuncis, i no fa servir analítica de tercers.",
+  "settings_stats": "Estadístiques d'ús anònimes",
+  "settings_statsHelp": "Quines pantalles i funcions es fan servir, mai la teva ubicació ni les teves rutes. Ajuda a millorar Běhánek.",
 
   "map_satellite": "Satèl·lit",
   "map_topo": "Muntanya",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Enregistrant la teva cursa",
   "notif_channel": "Enregistrament de curses",
+  "notif_liveChannel": "Estat de la cursa en directe",
 
   "cue_km": "{count, plural, one{1 quilòmetre} other{{count} quilòmetres}}",
   "cue_kmDecimal": "{value} quilòmetres",

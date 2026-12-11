@@ -100,7 +100,14 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Nicio dată nu părăsește vreodată telefonul. Běhánek nu are cont, server, analiză sau reclame.';
+      'Alergările, traseele și locația ta rămân în telefon. Běhánek nu are cont și nici reclame și nu folosește analiză de la terți.';
+
+  @override
+  String get settings_stats => 'Statistici de utilizare anonime';
+
+  @override
+  String get settings_statsHelp =>
+      'Ce ecrane și funcții se folosesc, niciodată locația sau traseele tale. Ajută la îmbunătățirea Běhánek.';
 
   @override
   String get map_satellite => 'Satelit';
@@ -417,6 +424,9 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get notif_channel => 'Înregistrarea alergării';
+
+  @override
+  String get notif_liveChannel => 'Starea alergării în direct';
 
   @override
   String cue_km(int count) {

@@ -99,7 +99,14 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Žiadne dáta nikdy neopustia tvoj telefón. Běhánek nemá účet, server, analytiku ani reklamy.';
+      'Tvoje behy, trasy a poloha zostávajú v telefóne. Běhánek nemá účet ani reklamy a nepoužíva analytiku tretích strán.';
+
+  @override
+  String get settings_stats => 'Anonymné štatistiky používania';
+
+  @override
+  String get settings_statsHelp =>
+      'Ktoré obrazovky a funkcie sa používajú, nikdy tvoja poloha ani trasy. Pomáha zlepšovať Běhánek.';
 
   @override
   String get map_satellite => 'Satelit';
@@ -416,6 +423,9 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get notif_channel => 'Záznam behu';
+
+  @override
+  String get notif_liveChannel => 'Priebeh behu';
 
   @override
   String cue_km(int count) {

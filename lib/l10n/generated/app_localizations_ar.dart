@@ -99,7 +99,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'لا تغادر أي بيانات هاتفك أبدًا. لا يوجد في Běhánek حساب ولا خادم ولا تحليلات ولا إعلانات.';
+      'تبقى جولات الجري والمسارات وموقعك على هاتفك. لا يوجد في Běhánek حساب ولا إعلانات، ولا يستخدم تحليلات من جهات خارجية.';
+
+  @override
+  String get settings_stats => 'إحصاءات استخدام مجهولة الهوية';
+
+  @override
+  String get settings_statsHelp =>
+      'أي الشاشات والميزات تُستخدم، وليس موقعك أو مساراتك أبدًا. يساعد ذلك على تحسين Běhánek.';
 
   @override
   String get map_satellite => 'قمر صناعي';
@@ -416,6 +423,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get notif_channel => 'تسجيل الجري';
+
+  @override
+  String get notif_liveChannel => 'حالة الجري المباشرة';
 
   @override
   String cue_km(int count) {

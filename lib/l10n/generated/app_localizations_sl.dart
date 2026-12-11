@@ -98,7 +98,14 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Nobeni podatki nikoli ne zapustijo tvojega telefona. Běhánek nima računa, strežnika, analitike ne oglasov.';
+      'Tvoji teki, poti in lokacija ostanejo na tvojem telefonu. Běhánek nima računa ne oglasov in ne uporablja analitike tretjih oseb.';
+
+  @override
+  String get settings_stats => 'Anonimna statistika uporabe';
+
+  @override
+  String get settings_statsHelp =>
+      'Kateri zasloni in funkcije se uporabljajo, nikoli tvoja lokacija ali poti. Pomaga izboljšati Běhánek.';
 
   @override
   String get map_satellite => 'Satelit';
@@ -415,6 +422,9 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get notif_channel => 'Snemanje teka';
+
+  @override
+  String get notif_liveChannel => 'Potek teka';
 
   @override
   String cue_km(int count) {

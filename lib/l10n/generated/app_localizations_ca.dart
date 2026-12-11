@@ -99,7 +99,14 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'Cap dada surt mai del teu telèfon. Běhánek no té compte, ni servidor, ni analítica, ni anuncis.';
+      'Les teves curses, rutes i ubicació es queden al teu telèfon. Běhánek no té compte ni anuncis, i no fa servir analítica de tercers.';
+
+  @override
+  String get settings_stats => 'Estadístiques d\'ús anònimes';
+
+  @override
+  String get settings_statsHelp =>
+      'Quines pantalles i funcions es fan servir, mai la teva ubicació ni les teves rutes. Ajuda a millorar Běhánek.';
 
   @override
   String get map_satellite => 'Satèl·lit';
@@ -417,6 +424,9 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get notif_channel => 'Enregistrament de curses';
+
+  @override
+  String get notif_liveChannel => 'Estat de la cursa en directe';
 
   @override
   String cue_km(int count) {

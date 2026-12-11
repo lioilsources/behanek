@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} langkah/min",
   "settings_mapLayer": "Peta",
   "settings_backup": "Sandarkan semua larian (ZIP GPX)",
-  "settings_privacy": "Tiada data yang pernah keluar dari telefon anda. Běhánek tiada akaun, pelayan, analitik atau iklan.",
+  "settings_privacy": "Larian, laluan dan lokasi anda kekal dalam telefon anda. Běhánek tiada akaun dan tiada iklan, dan tidak menggunakan analitik pihak ketiga.",
+  "settings_stats": "Statistik penggunaan tanpa nama",
+  "settings_statsHelp": "Skrin dan ciri mana yang digunakan, bukan sekali-kali lokasi atau laluan anda. Membantu menambah baik Běhánek.",
 
   "map_satellite": "Satelit",
   "map_topo": "Luar",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Merakam larian anda",
   "notif_channel": "Rakaman larian",
+  "notif_liveChannel": "Status larian langsung",
 
   "cue_km": "{count, plural, other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

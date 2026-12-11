@@ -98,7 +98,14 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get settings_privacy =>
-      'שום מידע לא יוצא מהטלפון שלך. ב־Běhánek אין חשבון, אין שרת, אין אנליטיקה ואין פרסומות.';
+      'הריצות, המסלולים והמיקום שלך נשארים בטלפון שלך. ב־Běhánek אין חשבון ואין פרסומות, והוא לא משתמש באנליטיקה של צד שלישי.';
+
+  @override
+  String get settings_stats => 'סטטיסטיקות שימוש אנונימיות';
+
+  @override
+  String get settings_statsHelp =>
+      'באילו מסכים ותכונות משתמשים, אף פעם לא המיקום או המסלולים שלך. עוזר לשפר את Běhánek.';
 
   @override
   String get map_satellite => 'לוויין';
@@ -415,6 +422,9 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get notif_channel => 'הקלטת ריצה';
+
+  @override
+  String get notif_liveChannel => 'מצב הריצה בזמן אמת';
 
   @override
   String cue_km(int count) {

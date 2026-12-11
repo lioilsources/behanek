@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} skritt/min",
   "settings_mapLayer": "Kart",
   "settings_backup": "Sikkerhetskopier alle turer (ZIP med GPX)",
-  "settings_privacy": "Ingen data forlater noen gang telefonen din. Běhánek har ingen konto, ingen server, ingen analyse og ingen reklame.",
+  "settings_privacy": "Løpene, rutene og posisjonen din blir på telefonen din. Běhánek har ingen konto og ingen reklame og bruker ingen analyse fra tredjeparter.",
+  "settings_stats": "Anonym bruksstatistikk",
+  "settings_statsHelp": "Hvilke skjermer og funksjoner som brukes, aldri posisjonen eller rutene dine. Hjelper med å gjøre Běhánek bedre.",
 
   "map_satellite": "Satellitt",
   "map_topo": "Friluft",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Registrerer løpeturen din",
   "notif_channel": "Registrering av løp",
+  "notif_liveChannel": "Løpet live",
 
   "cue_km": "{count, plural, one{1 kilometer} other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

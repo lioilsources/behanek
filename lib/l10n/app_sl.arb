@@ -30,7 +30,9 @@
   "settings_stepsPerMin": "{steps} korakov/min",
   "settings_mapLayer": "Zemljevid",
   "settings_backup": "Varnostna kopija vseh tekov (ZIP z GPX)",
-  "settings_privacy": "Nobeni podatki nikoli ne zapustijo tvojega telefona. Běhánek nima računa, strežnika, analitike ne oglasov.",
+  "settings_privacy": "Tvoji teki, poti in lokacija ostanejo na tvojem telefonu. Běhánek nima računa ne oglasov in ne uporablja analitike tretjih oseb.",
+  "settings_stats": "Anonimna statistika uporabe",
+  "settings_statsHelp": "Kateri zasloni in funkcije se uporabljajo, nikoli tvoja lokacija ali poti. Pomaga izboljšati Běhánek.",
 
   "map_satellite": "Satelit",
   "map_topo": "Pohodniški",
@@ -128,6 +130,7 @@
 
   "notif_recording": "Snemam tvoj tek",
   "notif_channel": "Snemanje teka",
+  "notif_liveChannel": "Potek teka",
 
   "cue_km": "{count, plural, one{{count} kilometer} two{{count} kilometra} few{{count} kilometri} other{{count} kilometrov}}",
   "cue_kmDecimal": "{value} kilometra",
