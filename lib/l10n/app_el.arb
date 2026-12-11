@@ -130,6 +130,7 @@
 
   "notif_recording": "Καταγραφή του τρεξίματός σου",
   "notif_channel": "Καταγραφή τρεξίματος",
+  "notif_liveChannel": "Ζωντανή κατάσταση τρεξίματος",
 
   "cue_km": "{count, plural, one{1 χιλιόμετρο} other{{count} χιλιόμετρα}}",
   "cue_kmDecimal": "{value} χιλιόμετρα",

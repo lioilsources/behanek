@@ -947,6 +947,9 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String get notif_channel => 'Gravação de corrida';
 
   @override
+  String get notif_liveChannel => 'Estado da corrida em direto';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

@@ -130,6 +130,7 @@
 
   "notif_recording": "Zaznamenávam tvoj beh",
   "notif_channel": "Záznam behu",
+  "notif_liveChannel": "Priebeh behu",
 
   "cue_km": "{count, plural, one{1 kilometer} few{{count} kilometre} many{{count} kilometra} other{{count} kilometrov}}",
   "cue_kmDecimal": "{value} kilometra",

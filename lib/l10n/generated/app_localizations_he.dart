@@ -424,6 +424,9 @@ class AppLocalizationsHe extends AppLocalizations {
   String get notif_channel => 'הקלטת ריצה';
 
   @override
+  String get notif_liveChannel => 'מצב הריצה בזמן אמת';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

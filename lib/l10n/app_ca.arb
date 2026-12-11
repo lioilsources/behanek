@@ -130,6 +130,7 @@
 
   "notif_recording": "Enregistrant la teva cursa",
   "notif_channel": "Enregistrament de curses",
+  "notif_liveChannel": "Estat de la cursa en directe",
 
   "cue_km": "{count, plural, one{1 quilòmetre} other{{count} quilòmetres}}",
   "cue_kmDecimal": "{value} quilòmetres",

@@ -425,6 +425,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get notif_channel => 'Inspelning av löpning';
 
   @override
+  String get notif_liveChannel => 'Löprundan live';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

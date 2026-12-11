@@ -425,6 +425,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get notif_channel => 'تسجيل الجري';
 
   @override
+  String get notif_liveChannel => 'حالة الجري المباشرة';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

@@ -130,6 +130,7 @@
 
   "notif_recording": "Merakam larian anda",
   "notif_channel": "Rakaman larian",
+  "notif_liveChannel": "Status larian langsung",
 
   "cue_km": "{count, plural, other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

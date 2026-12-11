@@ -130,6 +130,7 @@
 
   "notif_recording": "Koşun kaydediliyor",
   "notif_channel": "Koşu kaydı",
+  "notif_liveChannel": "Canlı koşu durumu",
 
   "cue_km": "{count, plural, one{1 kilometre} other{{count} kilometre}}",
   "cue_kmDecimal": "{value} kilometre",

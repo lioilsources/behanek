@@ -424,6 +424,9 @@ class AppLocalizationsSl extends AppLocalizations {
   String get notif_channel => 'Snemanje teka';
 
   @override
+  String get notif_liveChannel => 'Potek teka';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

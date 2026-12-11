@@ -130,6 +130,7 @@
 
   "notif_recording": "Snemam tvoj tek",
   "notif_channel": "Snemanje teka",
+  "notif_liveChannel": "Potek teka",
 
   "cue_km": "{count, plural, one{{count} kilometer} two{{count} kilometra} few{{count} kilometri} other{{count} kilometrov}}",
   "cue_kmDecimal": "{value} kilometra",

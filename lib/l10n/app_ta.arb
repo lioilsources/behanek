@@ -130,6 +130,7 @@
 
   "notif_recording": "உங்கள் ஓட்டம் பதிவாகிறது",
   "notif_channel": "ஓட்டப் பதிவு",
+  "notif_liveChannel": "ஓட்டத்தின் நேரலை நிலை",
 
   "cue_km": "{count, plural, one{1 கிலோமீட்டர்} other{{count} கிலோமீட்டர்}}",
   "cue_kmDecimal": "{value} கிலோமீட்டர்",

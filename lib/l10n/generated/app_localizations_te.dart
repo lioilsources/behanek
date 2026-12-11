@@ -425,6 +425,9 @@ class AppLocalizationsTe extends AppLocalizations {
   String get notif_channel => 'పరుగు రికార్డింగ్';
 
   @override
+  String get notif_liveChannel => 'పరుగు ప్రత్యక్ష స్థితి';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

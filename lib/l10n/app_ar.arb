@@ -130,6 +130,7 @@
 
   "notif_recording": "جارٍ تسجيل جولتك",
   "notif_channel": "تسجيل الجري",
+  "notif_liveChannel": "حالة الجري المباشرة",
 
   "cue_km": "{count, plural, zero{{count} كيلومتر} one{كيلومتر واحد} two{كيلومتران} few{{count} كيلومترات} many{{count} كيلومترًا} other{{count} كيلومتر}}",
   "cue_kmDecimal": "{value} كيلومتر",

@@ -426,6 +426,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get notif_channel => 'Înregistrarea alergării';
 
   @override
+  String get notif_liveChannel => 'Starea alergării în direct';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

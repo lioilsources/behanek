@@ -424,6 +424,9 @@ class AppLocalizationsMs extends AppLocalizations {
   String get notif_channel => 'Rakaman larian';
 
   @override
+  String get notif_liveChannel => 'Status larian langsung';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

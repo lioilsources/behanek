@@ -130,6 +130,7 @@
 
   "notif_recording": "మీ పరుగు రికార్డ్ అవుతోంది",
   "notif_channel": "పరుగు రికార్డింగ్",
+  "notif_liveChannel": "పరుగు ప్రత్యక్ష స్థితి",
 
   "cue_km": "{count, plural, one{1 కిలోమీటర్} other{{count} కిలోమీటర్లు}}",
   "cue_kmDecimal": "{value} కిలోమీటర్లు",

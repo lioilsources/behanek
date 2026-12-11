@@ -130,6 +130,7 @@
 
   "notif_recording": "正在記錄你的跑步",
   "notif_channel": "跑步紀錄",
+  "notif_liveChannel": "跑步即時狀態",
 
   "cue_km": "{count, plural, other{{count} 公里}}",
   "cue_kmDecimal": "{value} 公里",

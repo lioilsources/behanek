@@ -130,6 +130,7 @@
 
   "notif_recording": "Spelar in din runda",
   "notif_channel": "Inspelning av löpning",
+  "notif_liveChannel": "Löprundan live",
 
   "cue_km": "{count, plural, one{1 kilometer} other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

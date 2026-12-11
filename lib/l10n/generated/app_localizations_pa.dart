@@ -425,6 +425,9 @@ class AppLocalizationsPa extends AppLocalizations {
   String get notif_channel => 'ਦੌੜ ਰਿਕਾਰਡਿੰਗ';
 
   @override
+  String get notif_liveChannel => 'ਦੌੜ ਦੀ ਲਾਈਵ ਸਥਿਤੀ';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

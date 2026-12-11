@@ -130,6 +130,7 @@
 
   "notif_recording": "നിങ്ങളുടെ ഓട്ടം റെക്കോർഡ് ചെയ്യുന്നു",
   "notif_channel": "ഓട്ടം റെക്കോർഡിംഗ്",
+  "notif_liveChannel": "ഓട്ടത്തിന്റെ തത്സമയ നില",
 
   "cue_km": "{count, plural, one{1 കിലോമീറ്റർ} other{{count} കിലോമീറ്റർ}}",
   "cue_kmDecimal": "{value} കിലോമീറ്റർ",

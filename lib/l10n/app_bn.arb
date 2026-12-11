@@ -130,6 +130,7 @@
 
   "notif_recording": "আপনার দৌড় রেকর্ড হচ্ছে",
   "notif_channel": "দৌড় রেকর্ডিং",
+  "notif_liveChannel": "দৌড়ের লাইভ অবস্থা",
 
   "cue_km": "{count, plural, one{{count} কিলোমিটার} other{{count} কিলোমিটার}}",
   "cue_kmDecimal": "{value} কিলোমিটার",

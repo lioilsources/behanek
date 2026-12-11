@@ -426,6 +426,9 @@ class AppLocalizationsCa extends AppLocalizations {
   String get notif_channel => 'Enregistrament de curses';
 
   @override
+  String get notif_liveChannel => 'Estat de la cursa en directe';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

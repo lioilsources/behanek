@@ -130,6 +130,7 @@
 
   "notif_recording": "Snimam tvoje trčanje",
   "notif_channel": "Snimanje trčanja",
+  "notif_liveChannel": "Tijek trčanja",
 
   "cue_km": "{count, plural, one{{count} kilometar} few{{count} kilometra} other{{count} kilometara}}",
   "cue_kmDecimal": "{value} kilometra",

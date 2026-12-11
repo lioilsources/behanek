@@ -425,6 +425,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get notif_channel => 'ഓട്ടം റെക്കോർഡിംഗ്';
 
   @override
+  String get notif_liveChannel => 'ഓട്ടത്തിന്റെ തത്സമയ നില';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

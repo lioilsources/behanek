@@ -130,6 +130,7 @@
 
   "notif_recording": "Se înregistrează alergarea",
   "notif_channel": "Înregistrarea alergării",
+  "notif_liveChannel": "Starea alergării în direct",
 
   "cue_km": "{count, plural, one{1 kilometru} few{{count} kilometri} other{{count} de kilometri}}",
   "cue_kmDecimal": "{value} kilometri",

@@ -426,6 +426,9 @@ class AppLocalizationsEl extends AppLocalizations {
   String get notif_channel => 'Καταγραφή τρεξίματος';
 
   @override
+  String get notif_liveChannel => 'Ζωντανή κατάσταση τρεξίματος';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

@@ -423,6 +423,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get notif_channel => 'การบันทึกการวิ่ง';
 
   @override
+  String get notif_liveChannel => 'สถานะการวิ่งแบบสด';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

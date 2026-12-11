@@ -425,6 +425,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get notif_channel => 'ஓட்டப் பதிவு';
 
   @override
+  String get notif_liveChannel => 'ஓட்டத்தின் நேரலை நிலை';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

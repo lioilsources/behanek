@@ -130,6 +130,7 @@
 
   "notif_recording": "กำลังบันทึกการวิ่งของคุณ",
   "notif_channel": "การบันทึกการวิ่ง",
+  "notif_liveChannel": "สถานะการวิ่งแบบสด",
 
   "cue_km": "{count, plural, other{{count} กิโลเมตร}}",
   "cue_kmDecimal": "{value} กิโลเมตร",

@@ -130,6 +130,7 @@
 
   "notif_recording": "A gravar a tua corrida",
   "notif_channel": "Gravação de corrida",
+  "notif_liveChannel": "Estado da corrida em direto",
 
   "cue_km": "{count, plural, one{1 quilómetro} other{{count} quilómetros}}",
   "cue_kmDecimal": "{value} quilómetros",

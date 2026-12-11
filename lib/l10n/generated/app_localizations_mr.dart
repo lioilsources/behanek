@@ -425,6 +425,9 @@ class AppLocalizationsMr extends AppLocalizations {
   String get notif_channel => 'धाव रेकॉर्डिंग';
 
   @override
+  String get notif_liveChannel => 'धावेची थेट स्थिती';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

@@ -130,6 +130,7 @@
 
   "notif_recording": "Juoksua tallennetaan",
   "notif_channel": "Juoksun tallennus",
+  "notif_liveChannel": "Juoksun tila",
 
   "cue_km": "{count, plural, one{1 kilometri} other{{count} kilometriä}}",
   "cue_kmDecimal": "{value} kilometriä",

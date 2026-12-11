@@ -417,6 +417,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notif_channel => '跑步记录';
 
   @override
+  String get notif_liveChannel => '跑步实时状态';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -901,6 +904,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get notif_channel => '跑步紀錄';
+
+  @override
+  String get notif_liveChannel => '跑步即時狀態';
 
   @override
   String cue_km(int count) {

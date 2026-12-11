@@ -130,6 +130,7 @@
 
   "notif_recording": "מקליט את הריצה שלך",
   "notif_channel": "הקלטת ריצה",
+  "notif_liveChannel": "מצב הריצה בזמן אמת",
 
   "cue_km": "{count, plural, one{קילומטר אחד} two{שני קילומטרים} other{{count} קילומטרים}}",
   "cue_kmDecimal": "{value} קילומטרים",

@@ -130,6 +130,7 @@
 
   "notif_recording": "Registrerer løpeturen din",
   "notif_channel": "Registrering av løp",
+  "notif_liveChannel": "Løpet live",
 
   "cue_km": "{count, plural, one{1 kilometer} other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

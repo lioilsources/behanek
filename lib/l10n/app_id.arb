@@ -130,6 +130,7 @@
 
   "notif_recording": "Merekam larimu",
   "notif_channel": "Perekaman lari",
+  "notif_liveChannel": "Status lari langsung",
 
   "cue_km": "{count, plural, other{{count} kilometer}}",
   "cue_kmDecimal": "{value} kilometer",

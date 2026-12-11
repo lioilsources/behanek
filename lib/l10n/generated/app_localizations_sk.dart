@@ -425,6 +425,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get notif_channel => 'Záznam behu';
 
   @override
+  String get notif_liveChannel => 'Priebeh behu';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

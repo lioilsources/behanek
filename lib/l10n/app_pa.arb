@@ -130,6 +130,7 @@
 
   "notif_recording": "ਤੁਹਾਡੀ ਦੌੜ ਰਿਕਾਰਡ ਹੋ ਰਹੀ ਹੈ",
   "notif_channel": "ਦੌੜ ਰਿਕਾਰਡਿੰਗ",
+  "notif_liveChannel": "ਦੌੜ ਦੀ ਲਾਈਵ ਸਥਿਤੀ",
 
   "cue_km": "{count, plural, one{{count} ਕਿਲੋਮੀਟਰ} other{{count} ਕਿਲੋਮੀਟਰ}}",
   "cue_kmDecimal": "{value} ਕਿਲੋਮੀਟਰ",

@@ -130,6 +130,7 @@
 
   "notif_recording": "તમારી દોડ રેકોર્ડ થઈ રહી છે",
   "notif_channel": "દોડ રેકોર્ડિંગ",
+  "notif_liveChannel": "દોડની લાઇવ સ્થિતિ",
 
   "cue_km": "{count, plural, one{{count} કિલોમીટર} other{{count} કિલોમીટર}}",
   "cue_kmDecimal": "{value} કિલોમીટર",

@@ -425,6 +425,9 @@ class AppLocalizationsHr extends AppLocalizations {
   String get notif_channel => 'Snimanje trčanja';
 
   @override
+  String get notif_liveChannel => 'Tijek trčanja';
+
+  @override
   String cue_km(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
