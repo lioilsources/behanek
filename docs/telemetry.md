@@ -72,13 +72,19 @@ Sent with every event.
 
 Cold start, or a new session after more than 30 minutes in the background.
 Answers: what a new user does after the first launch; whether they come back
-(2nd, 3rd, 6th, 11th session; day 1, 2, 7, 30).
+(2nd, 3rd, 6th, 11th session; day 1, 2, 7, 30); daily, weekly and monthly
+active devices; retention by weekly install cohort.
 
 | Property | Type | Values |
 |---|---|---|
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | the first session of this install in its `session_band` |
 | `days_band_first` | bool | the first session of this install in its `days_band` |
+| `day_first` | bool | the first `app_open` of this device in its local day |
+| `week_first` | bool | the first `app_open` of this device in its local week (from Monday) |
+| `month_first` | bool | the first `app_open` of this device in its local month |
+| `install_week` | int | optional, only with `day_first: true`; the week measuring began (`TelemetryCalendar.week`), 0–10000, missing for `days_band: pre` |
+| `day_index` | int | optional, only with `day_first: true`; days since measuring began, 0–400 |
 | `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` |
 
 ### `screen_view`
