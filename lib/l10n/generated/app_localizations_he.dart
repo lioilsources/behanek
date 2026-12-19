@@ -97,6 +97,9 @@ class AppLocalizationsHe extends AppLocalizations {
   String get settings_backup => 'גיבוי כל הריצות (ZIP של GPX)';
 
   @override
+  String get settings_rate => 'דרגו את האפליקציה';
+
+  @override
   String get settings_privacy =>
       'הריצות, המסלולים והמיקום שלך נשארים בטלפון שלך. ב־Běhánek אין חשבון ואין פרסומות, והוא לא משתמש באנליטיקה של צד שלישי.';
 

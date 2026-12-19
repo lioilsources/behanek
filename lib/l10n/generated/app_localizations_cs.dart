@@ -97,6 +97,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settings_backup => 'Zálohovat všechny běhy (ZIP s GPX)';
 
   @override
+  String get settings_rate => 'Ohodnotit appku';
+
+  @override
   String get settings_privacy =>
       'Běhy, trasy a poloha zůstávají jen v telefonu. Běhánek nemá účet ani reklamy a nepoužívá analytiku třetích stran.';
 

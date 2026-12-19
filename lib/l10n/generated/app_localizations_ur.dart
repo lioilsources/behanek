@@ -98,6 +98,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get settings_backup => 'تمام دوڑوں کا بیک اپ (GPX کا ZIP)';
 
   @override
+  String get settings_rate => 'ایپ کی ریٹنگ دیں';
+
+  @override
   String get settings_privacy =>
       'آپ کی دوڑیں، روٹس اور مقام آپ کے فون ہی میں رہتے ہیں۔ Běhánek میں نہ اکاؤنٹ ہے نہ اشتہارات، اور یہ کسی تیسرے فریق کا اینالیٹکس استعمال نہیں کرتا۔';
 

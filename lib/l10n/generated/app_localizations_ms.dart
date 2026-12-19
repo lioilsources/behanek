@@ -97,6 +97,9 @@ class AppLocalizationsMs extends AppLocalizations {
   String get settings_backup => 'Sandarkan semua larian (ZIP GPX)';
 
   @override
+  String get settings_rate => 'Nilai aplikasi';
+
+  @override
   String get settings_privacy =>
       'Larian, laluan dan lokasi anda kekal dalam telefon anda. Běhánek tiada akaun dan tiada iklan, dan tidak menggunakan analitik pihak ketiga.';
 

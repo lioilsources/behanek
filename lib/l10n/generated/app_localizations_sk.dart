@@ -98,6 +98,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get settings_backup => 'Zálohovať všetky behy (ZIP s GPX)';
 
   @override
+  String get settings_rate => 'Ohodnotiť appku';
+
+  @override
   String get settings_privacy =>
       'Tvoje behy, trasy a poloha zostávajú v telefóne. Běhánek nemá účet ani reklamy a nepoužíva analytiku tretích strán.';
 

@@ -97,6 +97,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get settings_backup => 'สำรองการวิ่งทั้งหมด (ZIP ของ GPX)';
 
   @override
+  String get settings_rate => 'ให้คะแนนแอป';
+
+  @override
   String get settings_privacy =>
       'การวิ่ง เส้นทาง และตำแหน่งของคุณอยู่ในโทรศัพท์ของคุณเท่านั้น Běhánek ไม่มีบัญชีและไม่มีโฆษณา และไม่ใช้การวิเคราะห์ของบุคคลที่สาม';
 

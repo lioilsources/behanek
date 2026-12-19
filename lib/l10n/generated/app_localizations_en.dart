@@ -97,6 +97,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settings_backup => 'Back up all runs (ZIP of GPX)';
 
   @override
+  String get settings_rate => 'Rate the app';
+
+  @override
   String get settings_privacy =>
       'Your runs, routes and location stay on your phone. Běhánek has no account and no ads, and uses no third-party analytics.';
 

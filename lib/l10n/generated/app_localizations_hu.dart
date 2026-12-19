@@ -98,6 +98,9 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settings_backup => 'Minden futás mentése (ZIP GPX-ekkel)';
 
   @override
+  String get settings_rate => 'Értékeld az appot';
+
+  @override
   String get settings_privacy =>
       'A futásaid, útvonalaid és a helyzeted a telefonodon maradnak. A Běhánekben nincs fiók és reklám, és nem használ harmadik féltől származó analitikát.';
 

@@ -99,6 +99,9 @@ class AppLocalizationsRo extends AppLocalizations {
       'Copie de rezervă a tuturor alergărilor (ZIP cu GPX)';
 
   @override
+  String get settings_rate => 'Evaluează aplicația';
+
+  @override
   String get settings_privacy =>
       'Alergările, traseele și locația ta rămân în telefon. Běhánek nu are cont și nici reclame și nu folosește analiză de la terți.';
 

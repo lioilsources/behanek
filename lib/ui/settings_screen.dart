@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../core/settings.dart';
@@ -98,6 +99,12 @@ class SettingsScreen extends StatelessWidget {
                 await shareAllRunsZip(s.db, await s.db.watchRuns().first);
               },
               child: Text(l.settings_backup),
+            ),
+            const SizedBox(height: 12),
+            // Always the store page, never the native dialog (ol1n_liveops rules).
+            OutlinedButton(
+              onPressed: Ol1nLiveOps.review.openStorePage,
+              child: Text(l.settings_rate),
             ),
             const SizedBox(height: 24),
             Text(

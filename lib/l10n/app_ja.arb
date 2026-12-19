@@ -30,6 +30,7 @@
   "settings_stepsPerMin": "{steps}歩/分",
   "settings_mapLayer": "地図",
   "settings_backup": "全ランをバックアップ（GPXのZIP）",
+  "settings_rate": "アプリを評価",
   "settings_privacy": "ランの記録、ルート、位置情報はスマホの中だけに残ります。Běhánekにはアカウントも広告もなく、第三者の分析ツールも使いません。",
   "settings_stats": "匿名の利用統計",
   "settings_statsHelp": "どの画面や機能が使われているかだけで、位置情報やルートは送りません。Běhánekの改善に役立ちます。",

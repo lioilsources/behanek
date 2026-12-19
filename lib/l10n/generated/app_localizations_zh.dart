@@ -96,6 +96,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_backup => '备份所有跑步（GPX 的 ZIP 包）';
 
   @override
+  String get settings_rate => '为应用评分';
+
+  @override
   String get settings_privacy =>
       '你的跑步记录、路线和位置都只留在手机里。Běhánek 没有账号、没有广告，也不使用第三方分析。';
 
@@ -583,6 +586,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settings_backup => '備份所有跑步（GPX 的 ZIP 檔）';
+
+  @override
+  String get settings_rate => '為 App 評分';
 
   @override
   String get settings_privacy =>

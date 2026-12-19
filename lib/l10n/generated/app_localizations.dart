@@ -344,6 +344,12 @@ abstract class AppLocalizations {
   /// **'Back up all runs (ZIP of GPX)'**
   String get settings_backup;
 
+  /// Settings row; opens the app's store page to write a review.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate the app'**
+  String get settings_rate;
+
   /// No description provided for @settings_privacy.
   ///
   /// In en, this message translates to:

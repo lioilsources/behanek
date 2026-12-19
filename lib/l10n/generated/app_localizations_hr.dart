@@ -98,6 +98,9 @@ class AppLocalizationsHr extends AppLocalizations {
   String get settings_backup => 'Sigurnosna kopija svih trčanja (ZIP s GPX-om)';
 
   @override
+  String get settings_rate => 'Ocijeni aplikaciju';
+
+  @override
   String get settings_privacy =>
       'Tvoja trčanja, rute i lokacija ostaju na tvom telefonu. Běhánek nema račun ni oglase i ne koristi analitiku trećih strana.';
 

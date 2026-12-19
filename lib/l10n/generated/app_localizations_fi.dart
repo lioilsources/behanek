@@ -98,6 +98,9 @@ class AppLocalizationsFi extends AppLocalizations {
   String get settings_backup => 'Varmuuskopioi kaikki juoksut (GPX-ZIP)';
 
   @override
+  String get settings_rate => 'Arvioi sovellus';
+
+  @override
   String get settings_privacy =>
       'Juoksusi, reittisi ja sijaintisi pysyvät puhelimessasi. Běhánekissa ei ole tiliä eikä mainoksia, eikä se käytä kolmansien osapuolten analytiikkaa.';
 

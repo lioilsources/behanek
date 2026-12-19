@@ -98,6 +98,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get settings_backup => 'Tüm koşuları yedekle (GPX içeren ZIP)';
 
   @override
+  String get settings_rate => 'Uygulamayı değerlendir';
+
+  @override
   String get settings_privacy =>
       'Koşuların, rotaların ve konumun telefonunda kalır. Běhánek\'in hesabı ve reklamı yoktur, üçüncü taraf analitik de kullanmaz.';
 

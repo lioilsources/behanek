@@ -98,6 +98,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get settings_backup => 'Säkerhetskopiera alla rundor (ZIP med GPX)';
 
   @override
+  String get settings_rate => 'Betygsätt appen';
+
+  @override
   String get settings_privacy =>
       'Dina löprundor, rutter och din position stannar i telefonen. Běhánek har inget konto och ingen reklam och använder ingen analys från tredje part.';
 

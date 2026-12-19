@@ -98,6 +98,9 @@ class AppLocalizationsPl extends AppLocalizations {
   String get settings_backup => 'Kopia wszystkich biegów (ZIP z GPX)';
 
   @override
+  String get settings_rate => 'Oceń aplikację';
+
+  @override
   String get settings_privacy =>
       'Biegi, trasy i lokalizacja zostają w telefonie. Běhánek nie ma konta ani reklam i nie używa analityki firm trzecich.';
 

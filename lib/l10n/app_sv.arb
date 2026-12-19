@@ -30,6 +30,7 @@
   "settings_stepsPerMin": "{steps} steg/min",
   "settings_mapLayer": "Karta",
   "settings_backup": "Säkerhetskopiera alla rundor (ZIP med GPX)",
+  "settings_rate": "Betygsätt appen",
   "settings_privacy": "Dina löprundor, rutter och din position stannar i telefonen. Běhánek har inget konto och ingen reklam och använder ingen analys från tredje part.",
   "settings_stats": "Anonym användningsstatistik",
   "settings_statsHelp": "Vilka skärmar och funktioner som används, aldrig din position eller dina rutter. Hjälper till att göra Běhánek bättre.",

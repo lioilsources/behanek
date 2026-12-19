@@ -98,6 +98,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settings_backup => 'نسخ احتياطي لكل الجولات (ZIP من GPX)';
 
   @override
+  String get settings_rate => 'قيّم التطبيق';
+
+  @override
   String get settings_privacy =>
       'تبقى جولات الجري والمسارات وموقعك على هاتفك. لا يوجد في Běhánek حساب ولا إعلانات، ولا يستخدم تحليلات من جهات خارجية.';
 

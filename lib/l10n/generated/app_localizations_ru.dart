@@ -97,6 +97,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get settings_backup => 'Сохранить все пробежки (ZIP с GPX)';
 
   @override
+  String get settings_rate => 'Оценить приложение';
+
+  @override
   String get settings_privacy =>
       'Пробежки, маршруты и местоположение остаются в телефоне. У Běhánek нет аккаунта и рекламы, и он не использует стороннюю аналитику.';
 

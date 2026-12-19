@@ -98,6 +98,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settings_backup => 'Sao lưu mọi buổi chạy (ZIP chứa GPX)';
 
   @override
+  String get settings_rate => 'Đánh giá ứng dụng';
+
+  @override
   String get settings_privacy =>
       'Các buổi chạy, lộ trình và vị trí của bạn chỉ ở trên điện thoại. Běhánek không có tài khoản, không quảng cáo và không dùng phân tích của bên thứ ba.';
 

@@ -10,6 +10,7 @@ import 'core/settings.dart';
 import 'export/purchases.dart';
 import 'gps/run_controller.dart';
 import 'l10n/l10n.dart';
+import 'liveops/review.dart';
 import 'telemetry/telemetry_dictionary.dart';
 import 'ui/app.dart';
 
@@ -28,13 +29,30 @@ Future<void> main() async {
   final run = RunController(db, settings, audio);
   // Jazyk už pro první událost; MaterialApp ho pak drží aktuální.
   appLocale = basicLocaleListResolution(
-      WidgetsBinding.instance.platformDispatcher.locales, AppLocalizations.supportedLocales);
+    WidgetsBinding.instance.platformDispatcher.locales,
+    AppLocalizations.supportedLocales,
+  );
   unawaited(_initTelemetry(db, settings, run));
+  unawaited(_initLiveOps());
   runApp(BehanekApp(Services(db, settings, audio, run, purchases)));
 }
 
+/// Review prompt after a saved run (ol1n_liveops); state stays on the device.
+Future<void> _initLiveOps() async {
+  try {
+    final dir = await getApplicationSupportDirectory();
+    await initLiveOps(FileTelemetryStore('${dir.path}/liveops'));
+  } catch (_) {
+    // The review prompt must never stop the app.
+  }
+}
+
 /// Anonymní statistiky (docs/telemetry.md). Bez klíče v buildu tiché.
-Future<void> _initTelemetry(AppDb db, AppSettings settings, RunController run) async {
+Future<void> _initTelemetry(
+  AppDb db,
+  AppSettings settings,
+  RunController run,
+) async {
   try {
     final dir = await getApplicationSupportDirectory();
     await Telemetry.init(
@@ -46,7 +64,8 @@ Future<void> _initTelemetry(AppDb db, AppSettings settings, RunController run) a
       tester: kTesterBuild,
       // Kdo už má běhy nebo nastavení, appku používal před měřením.
       hadDataBefore: () async =>
-          (await db.loadSettings()).isNotEmpty || (await db.watchRuns().first).isNotEmpty,
+          (await db.loadSettings()).isNotEmpty ||
+          (await db.watchRuns().first).isNotEmpty,
       common: () => {'unit': settings.unit.name},
       pauseProps: () => {'running': run.phase != Phase.idle},
     );

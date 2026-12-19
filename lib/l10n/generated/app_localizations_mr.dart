@@ -98,6 +98,9 @@ class AppLocalizationsMr extends AppLocalizations {
   String get settings_backup => 'सर्व धावांचा बॅकअप (GPX चा ZIP)';
 
   @override
+  String get settings_rate => 'ॲपला रेटिंग द्या';
+
+  @override
   String get settings_privacy =>
       'तुमच्या धावा, मार्ग आणि स्थान तुमच्या फोनमध्येच राहतात. Běhánek मध्ये खाते किंवा जाहिराती नाहीत, आणि ते तृतीय पक्षाचे अ‍ॅनालिटिक्स वापरत नाही.';
 

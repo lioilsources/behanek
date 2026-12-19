@@ -98,6 +98,9 @@ class AppLocalizationsEl extends AppLocalizations {
   String get settings_backup => 'Αντίγραφο όλων των τρεξιμάτων (ZIP με GPX)';
 
   @override
+  String get settings_rate => 'Αξιολόγηση εφαρμογής';
+
+  @override
   String get settings_privacy =>
       'Τα τρεξίματα, οι διαδρομές και η τοποθεσία σου μένουν στο τηλέφωνό σου. Το Běhánek δεν έχει λογαριασμό ούτε διαφημίσεις και δεν χρησιμοποιεί αναλυτικά στοιχεία τρίτων.';
 
