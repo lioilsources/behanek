@@ -98,6 +98,9 @@ class AppLocalizationsNb extends AppLocalizations {
   String get settings_backup => 'Sikkerhetskopier alle turer (ZIP med GPX)';
 
   @override
+  String get settings_rate => 'Vurder appen';
+
+  @override
   String get settings_privacy =>
       'Løpene, rutene og posisjonen din blir på telefonen din. Běhánek har ingen konto og ingen reklame og bruker ingen analyse fra tredjeparter.';
 

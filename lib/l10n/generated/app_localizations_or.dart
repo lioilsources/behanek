@@ -98,6 +98,9 @@ class AppLocalizationsOr extends AppLocalizations {
   String get settings_backup => 'ସମସ୍ତ ଦୌଡ଼ର ବ୍ୟାକଅପ (GPX ର ZIP)';
 
   @override
+  String get settings_rate => 'ଆପ୍‌କୁ ରେଟ୍ କରନ୍ତୁ';
+
+  @override
   String get settings_privacy =>
       'ଆପଣଙ୍କ ଦୌଡ଼, ରୁଟ ଓ ଅବସ୍ଥାନ ଆପଣଙ୍କ ଫୋନରେ ହିଁ ରହେ। Běhánek ରେ ଆକାଉଣ୍ଟ କିମ୍ବା ବିଜ୍ଞାପନ ନାହିଁ, ଆଉ ଏହା ତୃତୀୟ ପକ୍ଷର ଆନାଲିଟିକ୍ସ ବ୍ୟବହାର କରେ ନାହିଁ।';
 

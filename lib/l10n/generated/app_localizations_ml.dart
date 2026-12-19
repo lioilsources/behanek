@@ -98,6 +98,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get settings_backup => 'എല്ലാ ഓട്ടങ്ങളുടെയും ബാക്കപ്പ് (GPX ZIP)';
 
   @override
+  String get settings_rate => 'ആപ്പ് റേറ്റ് ചെയ്യുക';
+
+  @override
   String get settings_privacy =>
       'നിങ്ങളുടെ ഓട്ടങ്ങളും റൂട്ടുകളും ലൊക്കേഷനും നിങ്ങളുടെ ഫോണിൽത്തന്നെ നിൽക്കും. Běhánek-ൽ അക്കൗണ്ടോ പരസ്യങ്ങളോ ഇല്ല, മൂന്നാം കക്ഷി അനലിറ്റിക്സും ഉപയോഗിക്കുന്നില്ല.';
 

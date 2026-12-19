@@ -30,6 +30,7 @@
   "settings_stepsPerMin": "{steps} pas/min",
   "settings_mapLayer": "Carte",
   "settings_backup": "Sauvegarder toutes les courses (ZIP de GPX)",
+  "settings_rate": "Noter l'appli",
   "settings_privacy": "Tes courses, tes parcours et ta position restent sur ton téléphone. Běhánek n'a ni compte ni pub et n'utilise aucune analyse tierce.",
   "settings_stats": "Statistiques d'utilisation anonymes",
   "settings_statsHelp": "Quels écrans et fonctions sont utilisés, jamais ta position ni tes parcours. Aide à améliorer Běhánek.",

@@ -97,6 +97,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get settings_backup => 'Cadangkan semua lari (ZIP berisi GPX)';
 
   @override
+  String get settings_rate => 'Beri rating aplikasi';
+
+  @override
   String get settings_privacy =>
       'Lari, rute, dan lokasimu tetap ada di ponselmu. Běhánek tidak punya akun maupun iklan, dan tidak memakai analitik pihak ketiga.';
 

@@ -98,6 +98,9 @@ class AppLocalizationsTe extends AppLocalizations {
   String get settings_backup => 'అన్ని పరుగుల బ్యాకప్ (GPX ZIP)';
 
   @override
+  String get settings_rate => 'యాప్‌ను రేట్ చేయండి';
+
+  @override
   String get settings_privacy =>
       'మీ పరుగులు, మార్గాలు, లొకేషన్ మీ ఫోన్‌లోనే ఉంటాయి. Běhánek‌లో ఖాతా లేదా ప్రకటనలు లేవు, ఇది మూడవ పక్ష అనలిటిక్స్‌ను వాడదు.';
 

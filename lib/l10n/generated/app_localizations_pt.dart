@@ -98,6 +98,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settings_backup => 'Backup de todas as corridas (ZIP de GPX)';
 
   @override
+  String get settings_rate => 'Avaliar o app';
+
+  @override
   String get settings_privacy =>
       'Suas corridas, rotas e localização ficam no seu celular. O Běhánek não tem conta nem anúncios e não usa análises de terceiros.';
 
@@ -616,6 +619,9 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String get settings_backup =>
       'Cópia de segurança de todas as corridas (ZIP de GPX)';
+
+  @override
+  String get settings_rate => 'Avaliar a app';
 
   @override
   String get settings_privacy =>

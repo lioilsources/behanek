@@ -98,6 +98,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get settings_backup => 'எல்லா ஓட்டங்களையும் காப்புப் பிரதி (GPX ZIP)';
 
   @override
+  String get settings_rate => 'ஆப்பை மதிப்பிடுங்கள்';
+
+  @override
   String get settings_privacy =>
       'உங்கள் ஓட்டங்கள், வழிகள், இருப்பிடம் அனைத்தும் உங்கள் தொலைபேசியிலேயே இருக்கும். Běhánek-இல் கணக்கோ விளம்பரங்களோ இல்லை, மூன்றாம் தரப்பு பகுப்பாய்வையும் அது பயன்படுத்துவதில்லை.';
 

@@ -30,6 +30,7 @@
   "settings_stepsPerMin": "{steps} kroků/min",
   "settings_mapLayer": "Mapový podklad",
   "settings_backup": "Zálohovat všechny běhy (ZIP s GPX)",
+  "settings_rate": "Ohodnotit appku",
   "settings_privacy": "Běhy, trasy a poloha zůstávají jen v telefonu. Běhánek nemá účet ani reklamy a nepoužívá analytiku třetích stran.",
   "settings_stats": "Anonymní statistiky používání",
   "settings_statsHelp": "Které obrazovky a funkce se používají, nikdy poloha ani trasy. Pomáhá zlepšovat Běhánek.",

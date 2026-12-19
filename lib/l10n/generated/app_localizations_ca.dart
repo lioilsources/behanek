@@ -98,6 +98,9 @@ class AppLocalizationsCa extends AppLocalizations {
   String get settings_backup => 'Còpia de totes les curses (ZIP de GPX)';
 
   @override
+  String get settings_rate => 'Valora l\'app';
+
+  @override
   String get settings_privacy =>
       'Les teves curses, rutes i ubicació es queden al teu telèfon. Běhánek no té compte ni anuncis, i no fa servir analítica de tercers.';
 

@@ -97,6 +97,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settings_backup => '모든 달리기 백업 (GPX ZIP)';
 
   @override
+  String get settings_rate => '앱 평가하기';
+
+  @override
   String get settings_privacy =>
       '달리기 기록, 경로, 위치는 휴대폰에만 남아요. Běhánek에는 계정과 광고가 없고 제3자 분석 도구도 쓰지 않아요.';
 

@@ -69,6 +69,10 @@ final behanekDictionary = TelemetryDictionary(
     'running': const BoolProp(),
   },
   events: {
+    ...TelemetryDictionary.liveOps(
+      coreActions: {'run_completed'},
+      moments: {'run_completed'},
+    ),
     ...TelemetryDictionary.flow(
       'run',
       results: {'discard', 'too_short'},

@@ -98,6 +98,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get settings_backup => 'ಎಲ್ಲಾ ಓಟಗಳ ಬ್ಯಾಕಪ್ (GPX ZIP)';
 
   @override
+  String get settings_rate => 'ಆ್ಯಪ್ ರೇಟ್ ಮಾಡಿ';
+
+  @override
   String get settings_privacy =>
       'ನಿಮ್ಮ ಓಟಗಳು, ಮಾರ್ಗಗಳು ಮತ್ತು ಸ್ಥಳ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. Běhánek‌ನಲ್ಲಿ ಖಾತೆ ಅಥವಾ ಜಾಹೀರಾತು ಇಲ್ಲ, ಮತ್ತು ಅದು ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಅನಾಲಿಟಿಕ್ಸ್ ಬಳಸುವುದಿಲ್ಲ.';
 

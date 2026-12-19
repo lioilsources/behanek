@@ -30,6 +30,7 @@
   "settings_stepsPerMin": "{steps} korakov/min",
   "settings_mapLayer": "Zemljevid",
   "settings_backup": "Varnostna kopija vseh tekov (ZIP z GPX)",
+  "settings_rate": "Oceni aplikacijo",
   "settings_privacy": "Tvoji teki, poti in lokacija ostanejo na tvojem telefonu. Běhánek nima računa ne oglasov in ne uporablja analitike tretjih oseb.",
   "settings_stats": "Anonimna statistika uporabe",
   "settings_statsHelp": "Kateri zasloni in funkcije se uporabljajo, nikoli tvoja lokacija ali poti. Pomaga izboljšati Běhánek.",

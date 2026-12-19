@@ -223,6 +223,35 @@ to import, stopped at the free preview).
 | `runs` | int | runs saved, 0–100000 |
 | `failed` | int | files or tracks that could not be read or were skipped, 0–100000 |
 
+### `core_action`
+
+A recorded run was saved (the app's main action, `run_completed`), sent by
+`ol1n_liveops`. Answers: how often the main action happens; feeds the review
+prompt rules on the device.
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `run_completed` |
+
+### `paywall_view`
+
+Part of the shared LiveOps vocabulary; Běhánek does not send it yet.
+
+### `review_requested`
+
+The native store review dialog was asked for after a saved run. The store
+decides whether it shows; the app never learns the rating. Answers: how
+often the prompt is offered.
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `run_completed` |
+
+### `store_review_link`
+
+"Rate the app" in Settings was tapped (opens the store page). Answers: how
+many rate on their own.
+
 ### `purchase_start`
 
 Unlock or restore was tapped on the import screen. Answers: how many reach

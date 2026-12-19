@@ -98,6 +98,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get settings_backup => 'Backup di tutte le corse (ZIP di GPX)';
 
   @override
+  String get settings_rate => 'Valuta l\'app';
+
+  @override
   String get settings_privacy =>
       'Corse, percorsi e posizione restano sul tuo telefono. Běhánek non ha account né pubblicità e non usa analisi di terze parti.';
 

@@ -96,6 +96,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settings_backup => '全ランをバックアップ（GPXのZIP）';
 
   @override
+  String get settings_rate => 'アプリを評価';
+
+  @override
   String get settings_privacy =>
       'ランの記録、ルート、位置情報はスマホの中だけに残ります。Běhánekにはアカウントも広告もなく、第三者の分析ツールも使いません。';
 

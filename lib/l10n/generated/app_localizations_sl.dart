@@ -97,6 +97,9 @@ class AppLocalizationsSl extends AppLocalizations {
   String get settings_backup => 'Varnostna kopija vseh tekov (ZIP z GPX)';
 
   @override
+  String get settings_rate => 'Oceni aplikacijo';
+
+  @override
   String get settings_privacy =>
       'Tvoji teki, poti in lokacija ostanejo na tvojem telefonu. Běhánek nima računa ne oglasov in ne uporablja analitike tretjih oseb.';
 

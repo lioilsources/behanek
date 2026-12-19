@@ -10,6 +10,7 @@ import '../gps/location_source.dart';
 import '../gps/run_controller.dart';
 import '../gps/run_tracker.dart';
 import '../l10n/l10n.dart';
+import '../liveops/review.dart';
 import '../map/tiles.dart';
 import 'app.dart';
 import 'detail_screen.dart';
@@ -352,6 +353,7 @@ class _RunScreenState extends State<RunScreen> {
               nav.pushReplacement(MaterialPageRoute(
                   settings: const RouteSettings(name: '/detail'),
                   builder: (_) => DetailScreen(runId: id)));
+              runCompleted();
             }
           },
           child: Text(l.run_save, style: const TextStyle(fontSize: 28)),
