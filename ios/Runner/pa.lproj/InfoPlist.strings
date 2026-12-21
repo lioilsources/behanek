@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek ਤੁਹਾਡੀ ਦੌੜ ਦਾ ਰੂਟ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ। ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਫ਼ੋਨ ਵਿੱਚ ਹੀ ਰਹਿੰਦਾ ਹੈ।";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek ਤੁਹਾਡੀ ਦੌੜ ਦਾ ਰੂਟ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ। ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਫ਼ੋਨ ਵਿੱਚ ਹੀ ਰਹਿੰਦਾ ਹੈ।";

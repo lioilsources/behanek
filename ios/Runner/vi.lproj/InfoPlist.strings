@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek ghi lại lộ trình buổi chạy của bạn. Vị trí chỉ nằm trên điện thoại của bạn.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek ghi lại lộ trình buổi chạy của bạn. Vị trí chỉ nằm trên điện thoại của bạn.";

@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek snima rutu tvog trčanja. Lokacija ostaje u tvom telefonu.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek snima rutu tvog trčanja. Lokacija ostaje u tvom telefonu.";

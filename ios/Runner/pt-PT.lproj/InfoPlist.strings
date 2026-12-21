@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "O Běhánek grava o percurso da tua corrida. A localização fica no telemóvel.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "O Běhánek grava o percurso da tua corrida. A localização fica no telemóvel.";
