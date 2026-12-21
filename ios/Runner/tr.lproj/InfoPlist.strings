@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek koşunun rotasını kaydeder. Konumun telefonunda kalır.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek koşunun rotasını kaydeder. Konumun telefonunda kalır.";

@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek записує маршрут твоєї пробіжки. Геолокація лишається тільки на телефоні.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek записує маршрут твоєї пробіжки. Геолокація лишається тільки на телефоні.";

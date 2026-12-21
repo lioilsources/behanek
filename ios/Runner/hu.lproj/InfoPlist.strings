@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "A Běhánek rögzíti a futásod útvonalát. A helyadataid a telefonodon maradnak.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "A Běhánek rögzíti a futásod útvonalát. A helyadataid a telefonodon maradnak.";

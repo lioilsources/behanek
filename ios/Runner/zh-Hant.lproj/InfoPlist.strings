@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Běhánek";
 "NSLocationWhenInUseUsageDescription" = "Běhánek 會記錄你的跑步路線。你的位置只會留在手機上。";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Běhánek 會記錄你的跑步路線。你的位置只會留在手機上。";
