@@ -23,6 +23,26 @@ class Purchases extends ChangeNotifier {
   bool pending = false;
   String? error;
 
+  ValueListenable<bool>? _pass;
+  Future<void> Function()? _restorePass;
+
+  /// Ol1n Pass: import unlocked while it lasts. Never written to the
+  /// settings: the Pass package keeps its own cache, and a refunded Pass
+  /// locks import again.
+  bool get hasPass => _pass?.value ?? false;
+
+  /// Import is unlocked: bought here, or through Ol1n Pass.
+  bool get unlocked => settings.importUnlocked || hasPass;
+
+  /// Makes Ol1n Pass a second way to unlock import, and [restore] part of
+  /// „Obnovit nákup“.
+  void attachPass(ValueListenable<bool> hasPass, {Future<void> Function()? restore}) {
+    _pass?.removeListener(notifyListeners);
+    _pass = hasPass..addListener(notifyListeners);
+    _restorePass = restore;
+    notifyListeners();
+  }
+
   /// Měření: jeden nákup nebo obnovení (`purchase_start` / `purchase_end`).
   TelemetryFlow? _flow;
 
@@ -71,6 +91,16 @@ class Purchases extends ChangeNotifier {
     _flow = Telemetry.flow('purchase', {'kind': 'restore'});
     notifyListeners();
     final flow = _flow;
+    try {
+      await _restorePass?.call();
+    } catch (e) {
+      debugPrint('Pass restore: $e');
+    }
+    if (hasPass && identical(_flow, flow)) {
+      _endFlow('ok');
+      pending = false;
+      notifyListeners();
+    }
     await _iap.restorePurchases();
     // Bez obnovitelných nákupů store nic nepošle — nečekáme věčně.
     Timer(const Duration(seconds: 8), () {
@@ -110,6 +140,7 @@ class Purchases extends ChangeNotifier {
 
   @override
   void dispose() {
+    _pass?.removeListener(notifyListeners);
     _sub?.cancel();
     super.dispose();
   }
