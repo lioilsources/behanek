@@ -7,6 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'audio/audio_cues.dart';
 import 'core/db.dart';
 import 'core/settings.dart';
+import 'export/pass_access.dart';
 import 'export/purchases.dart';
 import 'gps/run_controller.dart';
 import 'l10n/l10n.dart';
@@ -26,6 +27,8 @@ Future<void> main() async {
   final purchases = Purchases(settings);
   // Store nemusí odpovídat (offline) — appka se kvůli tomu nesmí zdržet.
   purchases.init().ignore();
+  PassAccess.attach(purchases);
+  PassAccess.init().ignore();
   final run = RunController(db, settings, audio);
   // Jazyk už pro první událost; MaterialApp ho pak drží aktuální.
   appLocale = basicLocaleListResolution(

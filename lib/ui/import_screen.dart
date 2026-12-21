@@ -4,6 +4,7 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../core/units.dart';
 import '../export/importer.dart';
+import '../export/pass_access.dart';
 import '../l10n/l10n.dart';
 import '../map/route_thumb.dart';
 import 'app.dart';
@@ -40,7 +41,7 @@ class _ImportScreenState extends State<ImportScreen> {
   @override
   void dispose() {
     // Odchod bez uložení: zamčený import skončil náhledem, jinak zrušeno.
-    _endFlow(_items != null && !_s.settings.importUnlocked ? 'preview' : 'cancel', 0);
+    _endFlow(_items != null && !_s.purchases.unlocked ? 'preview' : 'cancel', 0);
     super.dispose();
   }
 
@@ -72,7 +73,7 @@ class _ImportScreenState extends State<ImportScreen> {
     if (_failed > 0) Telemetry.errorShown('import_file');
     if (!items.any((c) => c.importable)) {
       _endFlow('empty', 0);
-    } else if (!_s.settings.importUnlocked) {
+    } else if (!_s.purchases.unlocked) {
       // Náhled je zdarma, uložit všechno jde až po nákupu.
       Telemetry.lockedTap('import_all');
     }
@@ -110,7 +111,7 @@ class _ImportScreenState extends State<ImportScreen> {
       body: ListenableBuilder(
         listenable: Listenable.merge([s.settings, s.purchases]),
         builder: (context, _) {
-          final unlocked = s.settings.importUnlocked;
+          final unlocked = s.purchases.unlocked;
           final items = _items;
           return ListView(
             padding: const EdgeInsets.all(16),
@@ -181,6 +182,7 @@ class _ImportScreenState extends State<ImportScreen> {
           onPressed: p.pending ? null : p.buy, child: Text(l.import_unlock(p.price))),
       const SizedBox(height: 8),
       TextButton(onPressed: p.pending ? null : p.restore, child: Text(l.import_restore)),
+      PassButton(purchases: p),
       if (p.error != null) Text(p.error!, style: const TextStyle(color: Colors.orangeAccent)),
     ];
   }
