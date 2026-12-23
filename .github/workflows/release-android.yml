@@ -1,7 +1,8 @@
 name: Release Android
 
 # Tag v1.2.3 → AAB + APK do GitHub Release, APK testerům přes Firebase App Distribution,
-# AAB rovnou do produkce v Google Play (firemní účet, interní test není potřeba).
+# AAB jako koncept na produkční track Google Play (firemní účet, interní test není potřeba);
+# vydání konceptu čeká na Olinovo „vydej do obchodu“.
 on:
   push:
     tags: ['v*']
@@ -102,4 +103,4 @@ jobs:
           releaseFiles: build/app/outputs/bundle/release/app-release.aab
           releaseName: ${{ github.ref_name }}
           track: production
-          status: completed
+          status: draft
